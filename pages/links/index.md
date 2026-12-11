@@ -13,6 +13,14 @@ links:
     desc: 折枝的树也能开花                                                                            #个签 or 描述
     email: remnantsaint@163.com                                                                     #个人邮箱
     color: "#0078e7"                                                                                #想要友链显示的颜色
+
+  - url: https://mingblog.site                                       
+    avatar: https://mingblog.site/icons/icon-512.png           
+    name: Ming                                                  
+    blog: MingBlog                                                   
+    desc: 记录日常生活、城市影像、旅行与观察，以及认真看过、读过和听过的作品。                                                    
+    email:                                                      
+    color: "#964B00"
 random: true
 ---
 ## 本站信息
@@ -45,22 +53,3 @@ color:        #友链颜色（可选，不选随机
 ## 我的小伙伴们
 
 <YunLinks :links="frontmatter.links" :random="frontmatter.random" />
-
-
----
-title: 
-color: '#87CEEB'
-keywords: 
-description: 
-aside: false	
-nav: false
-links: 
-  - url:                                             
-    avatar:           
-    name:                                                   
-    blog:                                                    
-    desc:                                                        
-    email:                                                      
-    color:                                                                 
-random: true
----
