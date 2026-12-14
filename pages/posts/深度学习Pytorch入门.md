@@ -9,8 +9,9 @@ top:
 tags: 
  - 深度学习
  - pytorch
-categories: 
- - 深度学习
+categories:
+  - 人工智能
+  - 深度学习
 ---
   本文章参考我是土堆教程，代码在 Cursor 上运行，PyCharm 中会报 Numpy 的版本依赖错误，可以尝试用高版本 Python  
 

@@ -9,9 +9,9 @@ top:
 tags: 
  - transformer
  - 深度学习
-categories: 
- - 深度学习
- - 文献精读
+categories:
+  - 人工智能
+  - 深度学习
 # author: @Remsait
 ---
 ## 摘要

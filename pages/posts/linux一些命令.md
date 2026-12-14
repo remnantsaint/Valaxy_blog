@@ -1,5 +1,7 @@
 ---
-categories: Linux
+categories:
+  - 编程与工程
+  - 系统与运维
 cover: 
 date: 2023-05-02 11:09:33
 image: 

@@ -1,5 +1,7 @@
 ---
-categories: 其他
+categories:
+  - 编程与工程
+  - 开发工具
 cover: 
 date: 2023-04-08 17:35:07
 image: 

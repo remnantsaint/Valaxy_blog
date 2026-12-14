@@ -1,7 +1,5 @@
 ---
-categories: 
-  - 算法基础
-  - 链表
+categories: []
 cover: 
 date: 2023-04-10 19:37:40
 updated: 2023-04-11

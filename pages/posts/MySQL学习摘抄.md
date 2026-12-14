@@ -8,8 +8,9 @@ cover:
 top: 
 tags: 
  - MySQL
-categories: 
- - 学习记录
+categories:
+  - 编程与工程
+  - 数据库
 draft: 
 # author: @Remsait
 ---

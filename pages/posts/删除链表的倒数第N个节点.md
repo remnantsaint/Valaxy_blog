@@ -6,9 +6,7 @@ cover:
 top: 
 tags: 
  - 链表
-categories: 
- - 算法基础
- - 链表
+categories: []
 # author: @Remsait
 ---
 ## 19. 删除链表的倒数第 N 个结点

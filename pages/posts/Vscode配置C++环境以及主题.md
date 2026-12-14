@@ -8,7 +8,9 @@ cover:
 top: 
 tags: 
   - C++
-categories: 其他
+categories:
+  - 编程与工程
+  - 开发工具
 # author: @Remsait
 ---
 

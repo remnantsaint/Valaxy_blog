@@ -8,8 +8,9 @@ cover:
 top: 
 tags: 
  - 深度学习
-categories: 
- - 深度学习
+categories:
+  - 人工智能
+  - 深度学习
 draft: 
 # author: @Remsait
 ---

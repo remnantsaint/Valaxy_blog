@@ -8,8 +8,9 @@ cover:
 top: 
 tags: 
  - ddg
-categories: 
- - 生物信息
+categories:
+  - 生物信息
+  - 蛋白质稳定性
 # author: @Remsait
 ---
 # ProSTAGE：利用蛋白质嵌入和图卷积网络预测突变对蛋白质稳定性的影响

@@ -10,7 +10,8 @@ tags:
  - STM32
  - 嵌入式
 categories:
- - 学习记录
+  - 编程与工程
+  - 嵌入式
 draft: 
 hide: true
 # author: @Remsait

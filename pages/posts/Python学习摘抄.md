@@ -8,8 +8,9 @@ cover:
 top: 
 tags: 
  - python
-categories: 
- - 学习记录
+categories:
+  - 编程与工程
+  - 编程语言
 draft: 
 # author: @Remsait
 ---

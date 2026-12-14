@@ -7,7 +7,9 @@ time_warning: true
 cover: 
 top: 
 tags: 
-categories: 生物信息
+categories:
+  - 生物信息
+  - 工具与实践
 draft: 
 # author: @Remsait
 ---

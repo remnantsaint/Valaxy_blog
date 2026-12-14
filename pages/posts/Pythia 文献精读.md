@@ -8,10 +8,11 @@ cover:
 top: 
 tags: 
  - ddg
-categories: 
- - 生物信息
+categories:
+  - 生物信息
+  - 蛋白质稳定性
 # author: @Remsait
-draft: true
+draft: false
 ---
 # 基于结构的自监督学习实现突变后蛋白质稳定性的超快速预测
   [Structure-based self-supervised learning enables ultrafast protein stability prediction upon mutation](https://doi.org/10.1016/j.xinn.2024.100750)

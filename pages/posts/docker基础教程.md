@@ -8,7 +8,9 @@ cover:
 top: 
 tags: 
 - docker
-categories: 其他
+categories:
+  - 编程与工程
+  - 系统与运维
 # author: @Remsait
 ---
 后悔没早用Docker了

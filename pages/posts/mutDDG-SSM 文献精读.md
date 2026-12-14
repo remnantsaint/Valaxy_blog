@@ -8,8 +8,9 @@ cover:
 top: 
 tags: 
  - ddg
-categories: 
- - 生物信息
+categories:
+  - 生物信息
+  - 蛋白质稳定性
 # author: @Remsait
 ---
 # 基于自监督方法学习到的几何表征预测突变诱导的蛋白质稳定性变化

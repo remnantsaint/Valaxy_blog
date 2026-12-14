@@ -8,8 +8,9 @@ cover:
 top: 
 tags: 
  - ddg
-categories: 
- - 生物信息
+categories:
+  - 生物信息
+  - 蛋白质稳定性
 # author: @Remsait
 ---
 # 一种基于深度学习序列的方法来预测蛋白质稳定性在遗传变异后的变化

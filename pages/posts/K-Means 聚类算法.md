@@ -5,7 +5,7 @@ date: 2024-09-23 11:44:10
 cover: 
 top: 
 tags: 机器学习
-categories: 
+categories:
   - 人工智能
   - 机器学习
 # author: @Remsait

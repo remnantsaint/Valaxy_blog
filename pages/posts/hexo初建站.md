@@ -1,5 +1,6 @@
 ---
-categories: 其他
+categories:
+  - 博客搭建
 cover: 
 date: 2022-12-29 16:30:48
 updated: 2022-12-31

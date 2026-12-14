@@ -1,5 +1,7 @@
 ---
-categories: 其他
+categories:
+  - 编程与工程
+  - 开发工具
 cover: 
 date: 2022-12-29 16:27:29
 updated: 2025-08-24

@@ -8,8 +8,9 @@ cover:
 top: 
 tags: 
  - ddg
-categories: 
- - 生物信息
+categories:
+  - 生物信息
+  - 蛋白质稳定性
 # author: @Remsait
 ---
 # 一种用于预测蛋白质变体自由能变化的反对称神经网络

@@ -7,8 +7,8 @@ time_warning: true
 cover: 
 top: 
 tags: valaxy
-categories: 
-  - 其他
+categories:
+  - 博客搭建
 # author: @Remsait
 ---
 ## 前言

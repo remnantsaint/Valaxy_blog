@@ -6,9 +6,9 @@ cover:
 top: 
 tags: 
   - 机器学习
-categories: 
-  - 人工智能
-  - 机器学习
+categories:
+  - 编程与工程
+  - 数据处理
 # author: @Remsait
 ---
 ## 大数据

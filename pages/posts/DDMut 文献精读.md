@@ -8,8 +8,9 @@ cover:
 top: 
 tags: 
  - ddg
-categories: 
- - 生物信息
+categories:
+  - 生物信息
+  - 蛋白质稳定性
 # author: @Remsait
 ---
 # DDMut: 使用深度学习预测突变对蛋白质稳定性的影响

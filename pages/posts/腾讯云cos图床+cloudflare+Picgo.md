@@ -6,7 +6,8 @@ time_warning: true
 cover: 
 top: 
 tags: 
-categories: 其他
+categories:
+  - 博客搭建
 # author: @Remsait
 ---
 

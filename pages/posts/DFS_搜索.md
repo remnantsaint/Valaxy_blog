@@ -1,7 +1,5 @@
 ---
-categories: 
-  - 算法基础
-  - 搜索
+categories: []
 cover: 
 date: 2023-04-11 12:22:11
 image: 

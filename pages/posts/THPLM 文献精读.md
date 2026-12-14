@@ -8,8 +8,9 @@ cover:
 top: 
 tags: 
  - ddg
-categories: 
- - 生物信息
+categories:
+  - 生物信息
+  - 蛋白质稳定性
 # author: @Remsait
 ---
 # THPLM：一种基于序列的深度学习框架，利用预训练的蛋白质语言模型预测点突变引起的蛋白质稳定性变化

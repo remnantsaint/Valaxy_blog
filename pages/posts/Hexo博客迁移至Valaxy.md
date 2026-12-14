@@ -1,5 +1,6 @@
 ---
-categories: 其他
+categories:
+  - 博客搭建
 cover: https://cloudflare.remsait.com/img/valaxy.png
 date: 2024-09-07 21:50:59
 updated: 2025-8-18

@@ -7,7 +7,7 @@ cover:
 top: 
 tags: 
   - 机器学习
-categories: 
+categories:
   - 人工智能
   - 机器学习
 # author: @Remsait

@@ -1,5 +1,7 @@
 ---
-categories: 其他
+categories:
+  - 编程与工程
+  - 开发工具
 date: 2023-06-20 07:51:51
 image: 
 layout: post

@@ -1,5 +1,5 @@
 ---
-categories: 
+categories:
   - 人工智能
   - 机器学习
 cover: 

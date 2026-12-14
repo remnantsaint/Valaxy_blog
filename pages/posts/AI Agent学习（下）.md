@@ -8,8 +8,9 @@ cover:
 top: 
 tags: 
  - AI
-categories: 
- - 学习记录
+categories:
+  - 人工智能
+  - 大模型与智能体
 draft: 
 # author: @Remsait
 ---
